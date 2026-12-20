@@ -1,0 +1,799 @@
+product_key;product_name;category;subcategory;is_script;list_price;fee_band
+P00001;Sports nutrition item 00001;Front shop;Sports nutrition;FALSE;195.36;
+P00002;Toiletries item 00002;Front shop;Toiletries;FALSE;237.46;
+P00003;Toiletries item 00003;Front shop;Toiletries;FALSE;234.99;
+P00004;Toiletries item 00004;Front shop;Toiletries;FALSE;112.61;
+P00005;Vitamins item 00005;Front shop;Vitamins;FALSE;128.91;
+P00006;Toiletries item 00006;Front shop;Toiletries;FALSE;194.53;
+P00007;Toiletries item 00007;Front shop;Toiletries;FALSE;448.26;
+P00008;Haircare item 00008;Front shop;Haircare;FALSE;185.55;
+P00009;Haircare item 00009;Front shop;Haircare;FALSE;164.41;
+P00010;Sports nutrition item 00010;Front shop;Sports nutrition;FALSE;210.75;
+P00011;Vitamins item 00011;Front shop;Vitamins;FALSE;62.70;
+P00012;Toiletries item 00012;Front shop;Toiletries;FALSE;325.68;
+P00013;Toiletries item 00013;Front shop;Toiletries;FALSE;329.41;
+P00014;Vitamins item 00014;Front shop;Vitamins;FALSE;354.91;
+P00015;Haircare item 00015;Front shop;Haircare;FALSE;175.00;
+P00016;Vitamins item 00016;Front shop;Vitamins;FALSE;175.41;
+P00017;Haircare item 00017;Front shop;Haircare;FALSE;349.77;
+P00018;Sports nutrition item 00018;Front shop;Sports nutrition;FALSE;163.67;
+P00019;Sports nutrition item 00019;Front shop;Sports nutrition;FALSE;328.71;
+P00020;Sports nutrition item 00020;Front shop;Sports nutrition;FALSE;136.02;
+P00021;Sports nutrition item 00021;Front shop;Sports nutrition;FALSE;202.97;
+P00022;Sports nutrition item 00022;Front shop;Sports nutrition;FALSE;177.84;
+P00023;Toiletries item 00023;Front shop;Toiletries;FALSE;132.55;
+P00024;Toiletries item 00024;Front shop;Toiletries;FALSE;342.48;
+P00025;Haircare item 00025;Front shop;Haircare;FALSE;142.73;
+P00026;Vitamins item 00026;Front shop;Vitamins;FALSE;127.34;
+P00027;Vitamins item 00027;Front shop;Vitamins;FALSE;157.40;
+P00028;Sports nutrition item 00028;Front shop;Sports nutrition;FALSE;245.26;
+P00029;Vitamins item 00029;Front shop;Vitamins;FALSE;249.40;
+P00030;Haircare item 00030;Front shop;Haircare;FALSE;88.44;
+P00031;Vitamins item 00031;Front shop;Vitamins;FALSE;384.83;
+P00032;Sports nutrition item 00032;Front shop;Sports nutrition;FALSE;324.65;
+P00033;Vitamins item 00033;Front shop;Vitamins;FALSE;284.06;
+P00034;Haircare item 00034;Front shop;Haircare;FALSE;454.68;
+P00035;Vitamins item 00035;Front shop;Vitamins;FALSE;288.40;
+P00036;Vitamins item 00036;Front shop;Vitamins;FALSE;159.18;
+P00037;Vitamins item 00037;Front shop;Vitamins;FALSE;215.18;
+P00038;Vitamins item 00038;Front shop;Vitamins;FALSE;256.33;
+P00039;Haircare item 00039;Front shop;Haircare;FALSE;257.96;
+P00040;Vitamins item 00040;Front shop;Vitamins;FALSE;373.11;
+P00041;Toiletries item 00041;Front shop;Toiletries;FALSE;134.41;
+P00042;Sports nutrition item 00042;Front shop;Sports nutrition;FALSE;296.72;
+P00043;Vitamins item 00043;Front shop;Vitamins;FALSE;178.03;
+P00044;Vitamins item 00044;Front shop;Vitamins;FALSE;146.46;
+P00045;Sports nutrition item 00045;Front shop;Sports nutrition;FALSE;334.96;
+P00046;Haircare item 00046;Front shop;Haircare;FALSE;227.45;
+P00047;Toiletries item 00047;Front shop;Toiletries;FALSE;218.25;
+P00048;Sports nutrition item 00048;Front shop;Sports nutrition;FALSE;351.52;
+P00049;Vitamins item 00049;Front shop;Vitamins;FALSE;437.71;
+P00050;Sports nutrition item 00050;Front shop;Sports nutrition;FALSE;279.08;
+P00051;Sports nutrition item 00051;Front shop;Sports nutrition;FALSE;223.66;
+P00052;Vitamins item 00052;Front shop;Vitamins;FALSE;254.15;
+P00053;Vitamins item 00053;Front shop;Vitamins;FALSE;353.52;
+P00054;Sports nutrition item 00054;Front shop;Sports nutrition;FALSE;154.32;
+P00055;Haircare item 00055;Front shop;Haircare;FALSE;415.42;
+P00056;Sports nutrition item 00056;Front shop;Sports nutrition;FALSE;248.04;
+P00057;Vitamins item 00057;Front shop;Vitamins;FALSE;172.74;
+P00058;Sports nutrition item 00058;Front shop;Sports nutrition;FALSE;356.26;
+P00059;Toiletries item 00059;Front shop;Toiletries;FALSE;185.67;
+P00060;Vitamins item 00060;Front shop;Vitamins;FALSE;267.34;
+P00061;Haircare item 00061;Front shop;Haircare;FALSE;82.79;
+P00062;Sports nutrition item 00062;Front shop;Sports nutrition;FALSE;297.23;
+P00063;Vitamins item 00063;Front shop;Vitamins;FALSE;440.14;
+P00064;Vitamins item 00064;Front shop;Vitamins;FALSE;267.22;
+P00065;Sports nutrition item 00065;Front shop;Sports nutrition;FALSE;260.48;
+P00066;Sports nutrition item 00066;Front shop;Sports nutrition;FALSE;309.49;
+P00067;Sports nutrition item 00067;Front shop;Sports nutrition;FALSE;293.12;
+P00068;Sports nutrition item 00068;Front shop;Sports nutrition;FALSE;284.46;
+P00069;Sports nutrition item 00069;Front shop;Sports nutrition;FALSE;290.57;
+P00070;Haircare item 00070;Front shop;Haircare;FALSE;340.20;
+P00071;Vitamins item 00071;Front shop;Vitamins;FALSE;102.42;
+P00072;Toiletries item 00072;Front shop;Toiletries;FALSE;231.79;
+P00073;Vitamins item 00073;Front shop;Vitamins;FALSE;349.56;
+P00074;Sports nutrition item 00074;Front shop;Sports nutrition;FALSE;75.26;
+P00075;Vitamins item 00075;Front shop;Vitamins;FALSE;182.54;
+P00076;Toiletries item 00076;Front shop;Toiletries;FALSE;247.90;
+P00077;Vitamins item 00077;Front shop;Vitamins;FALSE;293.52;
+P00078;Toiletries item 00078;Front shop;Toiletries;FALSE;345.81;
+P00079;Vitamins item 00079;Front shop;Vitamins;FALSE;422.01;
+P00080;Toiletries item 00080;Front shop;Toiletries;FALSE;218.05;
+P00081;Haircare item 00081;Front shop;Haircare;FALSE;124.09;
+P00082;Sports nutrition item 00082;Front shop;Sports nutrition;FALSE;247.22;
+P00083;Vitamins item 00083;Front shop;Vitamins;FALSE;137.77;
+P00084;Sports nutrition item 00084;Front shop;Sports nutrition;FALSE;264.96;
+P00085;Toiletries item 00085;Front shop;Toiletries;FALSE;233.03;
+P00086;Vitamins item 00086;Front shop;Vitamins;FALSE;394.19;
+P00087;Sports nutrition item 00087;Front shop;Sports nutrition;FALSE;284.08;
+P00088;Sports nutrition item 00088;Front shop;Sports nutrition;FALSE;294.55;
+P00089;Haircare item 00089;Front shop;Haircare;FALSE;270.52;
+P00090;Sports nutrition item 00090;Front shop;Sports nutrition;FALSE;257.78;
+P00091;Vitamins item 00091;Front shop;Vitamins;FALSE;189.30;
+P00092;Vitamins item 00092;Front shop;Vitamins;FALSE;277.07;
+P00093;Vitamins item 00093;Front shop;Vitamins;FALSE;126.86;
+P00094;Sports nutrition item 00094;Front shop;Sports nutrition;FALSE;196.12;
+P00095;Vitamins item 00095;Front shop;Vitamins;FALSE;320.95;
+P00096;Toiletries item 00096;Front shop;Toiletries;FALSE;258.83;
+P00097;Sports nutrition item 00097;Front shop;Sports nutrition;FALSE;111.75;
+P00098;Vitamins item 00098;Front shop;Vitamins;FALSE;310.63;
+P00099;Sports nutrition item 00099;Front shop;Sports nutrition;FALSE;136.74;
+P00100;Toiletries item 00100;Front shop;Toiletries;FALSE;217.67;
+P00101;Vitamins item 00101;Front shop;Vitamins;FALSE;199.48;
+P00102;Toiletries item 00102;Front shop;Toiletries;FALSE;162.12;
+P00103;Toiletries item 00103;Front shop;Toiletries;FALSE;429.05;
+P00104;Haircare item 00104;Front shop;Haircare;FALSE;87.22;
+P00105;Haircare item 00105;Front shop;Haircare;FALSE;298.36;
+P00106;Vitamins item 00106;Front shop;Vitamins;FALSE;283.12;
+P00107;Toiletries item 00107;Front shop;Toiletries;FALSE;272.64;
+P00108;Haircare item 00108;Front shop;Haircare;FALSE;367.06;
+P00109;Toiletries item 00109;Front shop;Toiletries;FALSE;162.14;
+P00110;Toiletries item 00110;Front shop;Toiletries;FALSE;229.62;
+P00111;Sports nutrition item 00111;Front shop;Sports nutrition;FALSE;155.17;
+P00112;Sports nutrition item 00112;Front shop;Sports nutrition;FALSE;182.97;
+P00113;Haircare item 00113;Front shop;Haircare;FALSE;86.72;
+P00114;Vitamins item 00114;Front shop;Vitamins;FALSE;209.83;
+P00115;Toiletries item 00115;Front shop;Toiletries;FALSE;379.41;
+P00116;Toiletries item 00116;Front shop;Toiletries;FALSE;329.83;
+P00117;Sports nutrition item 00117;Front shop;Sports nutrition;FALSE;173.56;
+P00118;Haircare item 00118;Front shop;Haircare;FALSE;172.48;
+P00119;Sports nutrition item 00119;Front shop;Sports nutrition;FALSE;234.51;
+P00120;Vitamins item 00120;Front shop;Vitamins;FALSE;196.72;
+P00121;Sports nutrition item 00121;Front shop;Sports nutrition;FALSE;74.59;
+P00122;Toiletries item 00122;Front shop;Toiletries;FALSE;94.09;
+P00123;Toiletries item 00123;Front shop;Toiletries;FALSE;231.49;
+P00124;Toiletries item 00124;Front shop;Toiletries;FALSE;209.04;
+P00125;Vitamins item 00125;Front shop;Vitamins;FALSE;306.42;
+P00126;Sports nutrition item 00126;Front shop;Sports nutrition;FALSE;195.19;
+P00127;Sports nutrition item 00127;Front shop;Sports nutrition;FALSE;202.87;
+P00128;Sports nutrition item 00128;Front shop;Sports nutrition;FALSE;224.56;
+P00129;Haircare item 00129;Front shop;Haircare;FALSE;242.65;
+P00130;Sports nutrition item 00130;Front shop;Sports nutrition;FALSE;126.12;
+P00131;Toiletries item 00131;Front shop;Toiletries;FALSE;278.84;
+P00132;Vitamins item 00132;Front shop;Vitamins;FALSE;458.38;
+P00133;Sports nutrition item 00133;Front shop;Sports nutrition;FALSE;116.26;
+P00134;Allergy item 00134;Pharmacy OTC;Allergy;FALSE;307.02;
+P00135;Digestive item 00135;Pharmacy OTC;Digestive;FALSE;193.55;
+P00136;Allergy item 00136;Pharmacy OTC;Allergy;FALSE;207.82;
+P00137;Digestive item 00137;Pharmacy OTC;Digestive;FALSE;111.37;
+P00138;Digestive item 00138;Pharmacy OTC;Digestive;FALSE;76.22;
+P00139;Digestive item 00139;Pharmacy OTC;Digestive;FALSE;233.82;
+P00140;Allergy item 00140;Pharmacy OTC;Allergy;FALSE;172.58;
+P00141;Pain relief item 00141;Pharmacy OTC;Pain relief;FALSE;145.71;
+P00142;Pain relief item 00142;Pharmacy OTC;Pain relief;FALSE;114.43;
+P00143;Cold and flu item 00143;Pharmacy OTC;Cold and flu;FALSE;109.93;
+P00144;Digestive item 00144;Pharmacy OTC;Digestive;FALSE;250.48;
+P00145;Allergy item 00145;Pharmacy OTC;Allergy;FALSE;223.48;
+P00146;Pain relief item 00146;Pharmacy OTC;Pain relief;FALSE;116.48;
+P00147;Pain relief item 00147;Pharmacy OTC;Pain relief;FALSE;282.24;
+P00148;Digestive item 00148;Pharmacy OTC;Digestive;FALSE;125.94;
+P00149;Digestive item 00149;Pharmacy OTC;Digestive;FALSE;113.86;
+P00150;Allergy item 00150;Pharmacy OTC;Allergy;FALSE;111.98;
+P00151;Pain relief item 00151;Pharmacy OTC;Pain relief;FALSE;244.23;
+P00152;Cold and flu item 00152;Pharmacy OTC;Cold and flu;FALSE;92.02;
+P00153;Cold and flu item 00153;Pharmacy OTC;Cold and flu;FALSE;125.88;
+P00154;Cold and flu item 00154;Pharmacy OTC;Cold and flu;FALSE;180.68;
+P00155;Digestive item 00155;Pharmacy OTC;Digestive;FALSE;139.27;
+P00156;Pain relief item 00156;Pharmacy OTC;Pain relief;FALSE;170.04;
+P00157;Pain relief item 00157;Pharmacy OTC;Pain relief;FALSE;89.28;
+P00158;Allergy item 00158;Pharmacy OTC;Allergy;FALSE;123.75;
+P00159;Cold and flu item 00159;Pharmacy OTC;Cold and flu;FALSE;140.04;
+P00160;Pain relief item 00160;Pharmacy OTC;Pain relief;FALSE;122.26;
+P00161;Digestive item 00161;Pharmacy OTC;Digestive;FALSE;86.17;
+P00162;Cold and flu item 00162;Pharmacy OTC;Cold and flu;FALSE;191.63;
+P00163;Allergy item 00163;Pharmacy OTC;Allergy;FALSE;106.51;
+P00164;Cold and flu item 00164;Pharmacy OTC;Cold and flu;FALSE;226.87;
+P00165;Digestive item 00165;Pharmacy OTC;Digestive;FALSE;201.30;
+P00166;Digestive item 00166;Pharmacy OTC;Digestive;FALSE;59.58;
+P00167;Cold and flu item 00167;Pharmacy OTC;Cold and flu;FALSE;256.37;
+P00168;Cold and flu item 00168;Pharmacy OTC;Cold and flu;FALSE;117.32;
+P00169;Pain relief item 00169;Pharmacy OTC;Pain relief;FALSE;198.21;
+P00170;Digestive item 00170;Pharmacy OTC;Digestive;FALSE;50.41;
+P00171;Digestive item 00171;Pharmacy OTC;Digestive;FALSE;140.48;
+P00172;Pain relief item 00172;Pharmacy OTC;Pain relief;FALSE;128.52;
+P00173;Allergy item 00173;Pharmacy OTC;Allergy;FALSE;54.86;
+P00174;Cold and flu item 00174;Pharmacy OTC;Cold and flu;FALSE;136.75;
+P00175;Digestive item 00175;Pharmacy OTC;Digestive;FALSE;115.34;
+P00176;Digestive item 00176;Pharmacy OTC;Digestive;FALSE;169.06;
+P00177;Digestive item 00177;Pharmacy OTC;Digestive;FALSE;88.60;
+P00178;Digestive item 00178;Pharmacy OTC;Digestive;FALSE;160.23;
+P00179;Cold and flu item 00179;Pharmacy OTC;Cold and flu;FALSE;157.34;
+P00180;Allergy item 00180;Pharmacy OTC;Allergy;FALSE;186.03;
+P00181;Cold and flu item 00181;Pharmacy OTC;Cold and flu;FALSE;157.87;
+P00182;Allergy item 00182;Pharmacy OTC;Allergy;FALSE;51.23;
+P00183;Pain relief item 00183;Pharmacy OTC;Pain relief;FALSE;64.77;
+P00184;Pain relief item 00184;Pharmacy OTC;Pain relief;FALSE;244.16;
+P00185;Cold and flu item 00185;Pharmacy OTC;Cold and flu;FALSE;229.04;
+P00186;Allergy item 00186;Pharmacy OTC;Allergy;FALSE;149.70;
+P00187;Cold and flu item 00187;Pharmacy OTC;Cold and flu;FALSE;155.80;
+P00188;Pain relief item 00188;Pharmacy OTC;Pain relief;FALSE;138.37;
+P00189;Allergy item 00189;Pharmacy OTC;Allergy;FALSE;67.57;
+P00190;Digestive item 00190;Pharmacy OTC;Digestive;FALSE;132.64;
+P00191;Cold and flu item 00191;Pharmacy OTC;Cold and flu;FALSE;153.26;
+P00192;Pain relief item 00192;Pharmacy OTC;Pain relief;FALSE;199.77;
+P00193;Pain relief item 00193;Pharmacy OTC;Pain relief;FALSE;56.60;
+P00194;Cold and flu item 00194;Pharmacy OTC;Cold and flu;FALSE;278.75;
+P00195;Pain relief item 00195;Pharmacy OTC;Pain relief;FALSE;84.34;
+P00196;Allergy item 00196;Pharmacy OTC;Allergy;FALSE;167.53;
+P00197;Pain relief item 00197;Pharmacy OTC;Pain relief;FALSE;191.94;
+P00198;Pain relief item 00198;Pharmacy OTC;Pain relief;FALSE;140.73;
+P00199;Allergy item 00199;Pharmacy OTC;Allergy;FALSE;157.65;
+P00200;Cold and flu item 00200;Pharmacy OTC;Cold and flu;FALSE;237.48;
+P00201;Cold and flu item 00201;Pharmacy OTC;Cold and flu;FALSE;169.42;
+P00202;Pain relief item 00202;Pharmacy OTC;Pain relief;FALSE;174.95;
+P00203;Cold and flu item 00203;Pharmacy OTC;Cold and flu;FALSE;158.59;
+P00204;Cold and flu item 00204;Pharmacy OTC;Cold and flu;FALSE;119.63;
+P00205;Pain relief item 00205;Pharmacy OTC;Pain relief;FALSE;129.52;
+P00206;Pain relief item 00206;Pharmacy OTC;Pain relief;FALSE;142.06;
+P00207;Pain relief item 00207;Pharmacy OTC;Pain relief;FALSE;102.91;
+P00208;Digestive item 00208;Pharmacy OTC;Digestive;FALSE;158.39;
+P00209;Digestive item 00209;Pharmacy OTC;Digestive;FALSE;71.63;
+P00210;Pain relief item 00210;Pharmacy OTC;Pain relief;FALSE;197.47;
+P00211;Pain relief item 00211;Pharmacy OTC;Pain relief;FALSE;116.07;
+P00212;Allergy item 00212;Pharmacy OTC;Allergy;FALSE;53.21;
+P00213;Pain relief item 00213;Pharmacy OTC;Pain relief;FALSE;170.83;
+P00214;Pain relief item 00214;Pharmacy OTC;Pain relief;FALSE;224.12;
+P00215;Cold and flu item 00215;Pharmacy OTC;Cold and flu;FALSE;196.10;
+P00216;Digestive item 00216;Pharmacy OTC;Digestive;FALSE;174.17;
+P00217;Allergy item 00217;Pharmacy OTC;Allergy;FALSE;224.24;
+P00218;Pain relief item 00218;Pharmacy OTC;Pain relief;FALSE;110.42;
+P00219;Allergy item 00219;Pharmacy OTC;Allergy;FALSE;137.87;
+P00220;Cold and flu item 00220;Pharmacy OTC;Cold and flu;FALSE;190.77;
+P00221;Allergy item 00221;Pharmacy OTC;Allergy;FALSE;216.14;
+P00222;Allergy item 00222;Pharmacy OTC;Allergy;FALSE;108.98;
+P00223;Allergy item 00223;Pharmacy OTC;Allergy;FALSE;176.23;
+P00224;Pain relief item 00224;Pharmacy OTC;Pain relief;FALSE;205.75;
+P00225;Digestive item 00225;Pharmacy OTC;Digestive;FALSE;151.56;
+P00226;Digestive item 00226;Pharmacy OTC;Digestive;FALSE;160.00;
+P00227;Cold and flu item 00227;Pharmacy OTC;Cold and flu;FALSE;212.18;
+P00228;Cold and flu item 00228;Pharmacy OTC;Cold and flu;FALSE;82.04;
+P00229;Pain relief item 00229;Pharmacy OTC;Pain relief;FALSE;116.27;
+P00230;Allergy item 00230;Pharmacy OTC;Allergy;FALSE;116.44;
+P00231;Allergy item 00231;Pharmacy OTC;Allergy;FALSE;174.97;
+P00232;Allergy item 00232;Pharmacy OTC;Allergy;FALSE;54.75;
+P00233;Allergy item 00233;Pharmacy OTC;Allergy;FALSE;124.36;
+P00234;Allergy item 00234;Pharmacy OTC;Allergy;FALSE;188.60;
+P00235;Allergy item 00235;Pharmacy OTC;Allergy;FALSE;291.55;
+P00236;Cold and flu item 00236;Pharmacy OTC;Cold and flu;FALSE;256.88;
+P00237;Cold and flu item 00237;Pharmacy OTC;Cold and flu;FALSE;250.75;
+P00238;Allergy item 00238;Pharmacy OTC;Allergy;FALSE;162.85;
+P00239;Pain relief item 00239;Pharmacy OTC;Pain relief;FALSE;127.75;
+P00240;Pain relief item 00240;Pharmacy OTC;Pain relief;FALSE;106.24;
+P00241;Digestive item 00241;Pharmacy OTC;Digestive;FALSE;155.93;
+P00242;Allergy item 00242;Pharmacy OTC;Allergy;FALSE;138.96;
+P00243;Allergy item 00243;Pharmacy OTC;Allergy;FALSE;154.31;
+P00244;Allergy item 00244;Pharmacy OTC;Allergy;FALSE;213.75;
+P00245;Allergy item 00245;Pharmacy OTC;Allergy;FALSE;266.24;
+P00246;Pain relief item 00246;Pharmacy OTC;Pain relief;FALSE;98.12;
+P00247;Pain relief item 00247;Pharmacy OTC;Pain relief;FALSE;202.42;
+P00248;Allergy item 00248;Pharmacy OTC;Allergy;FALSE;143.56;
+P00249;Cold and flu item 00249;Pharmacy OTC;Cold and flu;FALSE;151.53;
+P00250;Pain relief item 00250;Pharmacy OTC;Pain relief;FALSE;211.57;
+P00251;Cold and flu item 00251;Pharmacy OTC;Cold and flu;FALSE;238.48;
+P00252;Pain relief item 00252;Pharmacy OTC;Pain relief;FALSE;156.00;
+P00253;Cold and flu item 00253;Pharmacy OTC;Cold and flu;FALSE;150.89;
+P00254;Allergy item 00254;Pharmacy OTC;Allergy;FALSE;84.41;
+P00255;Pain relief item 00255;Pharmacy OTC;Pain relief;FALSE;189.94;
+P00256;Digestive item 00256;Pharmacy OTC;Digestive;FALSE;100.10;
+P00257;Allergy item 00257;Pharmacy OTC;Allergy;FALSE;176.28;
+P00258;Pain relief item 00258;Pharmacy OTC;Pain relief;FALSE;172.89;
+P00259;Digestive item 00259;Pharmacy OTC;Digestive;FALSE;204.13;
+P00260;Allergy item 00260;Pharmacy OTC;Allergy;FALSE;110.68;
+P00261;Allergy item 00261;Pharmacy OTC;Allergy;FALSE;194.77;
+P00262;Cold and flu item 00262;Pharmacy OTC;Cold and flu;FALSE;234.93;
+P00263;Pain relief item 00263;Pharmacy OTC;Pain relief;FALSE;242.87;
+P00264;Pain relief item 00264;Pharmacy OTC;Pain relief;FALSE;150.63;
+P00265;Pain relief item 00265;Pharmacy OTC;Pain relief;FALSE;129.43;
+P00266;Digestive item 00266;Pharmacy OTC;Digestive;FALSE;136.73;
+P00267;Acute item 00267;Dispensary;Acute;TRUE;889.98;R424 to R1,530
+P00268;Chronic item 00268;Dispensary;Chronic;TRUE;1093.62;R424 to R1,530
+P00269;Compounded item 00269;Dispensary;Compounded;TRUE;302.43;R159 to R423
+P00270;Schedule 5 item 00270;Dispensary;Schedule 5;TRUE;1340.03;R424 to R1,530
+P00271;Compounded item 00271;Dispensary;Compounded;TRUE;1542.21;R1,531 and above
+P00272;Schedule 5 item 00272;Dispensary;Schedule 5;TRUE;591.72;R424 to R1,530
+P00273;Chronic item 00273;Dispensary;Chronic;TRUE;998.57;R424 to R1,530
+P00274;Schedule 5 item 00274;Dispensary;Schedule 5;TRUE;201.76;R159 to R423
+P00275;Schedule 5 item 00275;Dispensary;Schedule 5;TRUE;147.17;Under R159
+P00276;Compounded item 00276;Dispensary;Compounded;TRUE;896.42;R424 to R1,530
+P00277;Compounded item 00277;Dispensary;Compounded;TRUE;1219.14;R424 to R1,530
+P00278;Chronic item 00278;Dispensary;Chronic;TRUE;744.82;R424 to R1,530
+P00279;Compounded item 00279;Dispensary;Compounded;TRUE;447.07;R424 to R1,530
+P00280;Schedule 5 item 00280;Dispensary;Schedule 5;TRUE;391.59;R159 to R423
+P00281;Compounded item 00281;Dispensary;Compounded;TRUE;1571.64;R1,531 and above
+P00282;Acute item 00282;Dispensary;Acute;TRUE;536.98;R424 to R1,530
+P00283;Compounded item 00283;Dispensary;Compounded;TRUE;79.91;Under R159
+P00284;Acute item 00284;Dispensary;Acute;TRUE;212.98;R159 to R423
+P00285;Compounded item 00285;Dispensary;Compounded;TRUE;99.97;Under R159
+P00286;Schedule 5 item 00286;Dispensary;Schedule 5;TRUE;883.29;R424 to R1,530
+P00287;Compounded item 00287;Dispensary;Compounded;TRUE;109.57;Under R159
+P00288;Compounded item 00288;Dispensary;Compounded;TRUE;496.76;R424 to R1,530
+P00289;Chronic item 00289;Dispensary;Chronic;TRUE;1117.76;R424 to R1,530
+P00290;Compounded item 00290;Dispensary;Compounded;TRUE;505.02;R424 to R1,530
+P00291;Acute item 00291;Dispensary;Acute;TRUE;511.01;R424 to R1,530
+P00292;Compounded item 00292;Dispensary;Compounded;TRUE;382.63;R159 to R423
+P00293;Compounded item 00293;Dispensary;Compounded;TRUE;1734.85;R1,531 and above
+P00294;Schedule 5 item 00294;Dispensary;Schedule 5;TRUE;488.42;R424 to R1,530
+P00295;Chronic item 00295;Dispensary;Chronic;TRUE;464.18;R424 to R1,530
+P00296;Schedule 5 item 00296;Dispensary;Schedule 5;TRUE;284.56;R159 to R423
+P00297;Compounded item 00297;Dispensary;Compounded;TRUE;1087.14;R424 to R1,530
+P00298;Chronic item 00298;Dispensary;Chronic;TRUE;1238.62;R424 to R1,530
+P00299;Compounded item 00299;Dispensary;Compounded;TRUE;443.28;R424 to R1,530
+P00300;Chronic item 00300;Dispensary;Chronic;TRUE;155.80;Under R159
+P00301;Schedule 5 item 00301;Dispensary;Schedule 5;TRUE;1377.81;R424 to R1,530
+P00302;Schedule 5 item 00302;Dispensary;Schedule 5;TRUE;473.65;R424 to R1,530
+P00303;Compounded item 00303;Dispensary;Compounded;TRUE;971.99;R424 to R1,530
+P00304;Chronic item 00304;Dispensary;Chronic;TRUE;1446.13;R424 to R1,530
+P00305;Chronic item 00305;Dispensary;Chronic;TRUE;616.75;R424 to R1,530
+P00306;Schedule 5 item 00306;Dispensary;Schedule 5;TRUE;433.43;R424 to R1,530
+P00307;Compounded item 00307;Dispensary;Compounded;TRUE;546.11;R424 to R1,530
+P00308;Chronic item 00308;Dispensary;Chronic;TRUE;665.66;R424 to R1,530
+P00309;Acute item 00309;Dispensary;Acute;TRUE;445.53;R424 to R1,530
+P00310;Acute item 00310;Dispensary;Acute;TRUE;1115.05;R424 to R1,530
+P00311;Compounded item 00311;Dispensary;Compounded;TRUE;745.08;R424 to R1,530
+P00312;Acute item 00312;Dispensary;Acute;TRUE;1893.85;R1,531 and above
+P00313;Compounded item 00313;Dispensary;Compounded;TRUE;542.42;R424 to R1,530
+P00314;Chronic item 00314;Dispensary;Chronic;TRUE;1396.64;R424 to R1,530
+P00315;Schedule 5 item 00315;Dispensary;Schedule 5;TRUE;457.62;R424 to R1,530
+P00316;Chronic item 00316;Dispensary;Chronic;TRUE;509.11;R424 to R1,530
+P00317;Acute item 00317;Dispensary;Acute;TRUE;382.74;R159 to R423
+P00318;Compounded item 00318;Dispensary;Compounded;TRUE;347.99;R159 to R423
+P00319;Schedule 5 item 00319;Dispensary;Schedule 5;TRUE;795.07;R424 to R1,530
+P00320;Compounded item 00320;Dispensary;Compounded;TRUE;159.71;R159 to R423
+P00321;Compounded item 00321;Dispensary;Compounded;TRUE;604.56;R424 to R1,530
+P00322;Acute item 00322;Dispensary;Acute;TRUE;1319.40;R424 to R1,530
+P00323;Compounded item 00323;Dispensary;Compounded;TRUE;706.86;R424 to R1,530
+P00324;Chronic item 00324;Dispensary;Chronic;TRUE;235.11;R159 to R423
+P00325;Acute item 00325;Dispensary;Acute;TRUE;437.00;R424 to R1,530
+P00326;Schedule 5 item 00326;Dispensary;Schedule 5;TRUE;412.11;R159 to R423
+P00327;Acute item 00327;Dispensary;Acute;TRUE;463.17;R424 to R1,530
+P00328;Schedule 5 item 00328;Dispensary;Schedule 5;TRUE;817.31;R424 to R1,530
+P00329;Compounded item 00329;Dispensary;Compounded;TRUE;375.52;R159 to R423
+P00330;Chronic item 00330;Dispensary;Chronic;TRUE;112.83;Under R159
+P00331;Chronic item 00331;Dispensary;Chronic;TRUE;793.72;R424 to R1,530
+P00332;Acute item 00332;Dispensary;Acute;TRUE;510.91;R424 to R1,530
+P00333;Acute item 00333;Dispensary;Acute;TRUE;1561.57;R1,531 and above
+P00334;Chronic item 00334;Dispensary;Chronic;TRUE;941.95;R424 to R1,530
+P00335;Compounded item 00335;Dispensary;Compounded;TRUE;1152.28;R424 to R1,530
+P00336;Compounded item 00336;Dispensary;Compounded;TRUE;595.54;R424 to R1,530
+P00337;Acute item 00337;Dispensary;Acute;TRUE;591.55;R424 to R1,530
+P00338;Schedule 5 item 00338;Dispensary;Schedule 5;TRUE;586.60;R424 to R1,530
+P00339;Acute item 00339;Dispensary;Acute;TRUE;590.30;R424 to R1,530
+P00340;Compounded item 00340;Dispensary;Compounded;TRUE;156.94;Under R159
+P00341;Compounded item 00341;Dispensary;Compounded;TRUE;730.89;R424 to R1,530
+P00342;Acute item 00342;Dispensary;Acute;TRUE;807.86;R424 to R1,530
+P00343;Schedule 5 item 00343;Dispensary;Schedule 5;TRUE;387.55;R159 to R423
+P00344;Compounded item 00344;Dispensary;Compounded;TRUE;1509.00;R424 to R1,530
+P00345;Compounded item 00345;Dispensary;Compounded;TRUE;530.16;R424 to R1,530
+P00346;Schedule 5 item 00346;Dispensary;Schedule 5;TRUE;1397.64;R424 to R1,530
+P00347;Schedule 5 item 00347;Dispensary;Schedule 5;TRUE;443.58;R424 to R1,530
+P00348;Compounded item 00348;Dispensary;Compounded;TRUE;454.52;R424 to R1,530
+P00349;Schedule 5 item 00349;Dispensary;Schedule 5;TRUE;214.69;R159 to R423
+P00350;Acute item 00350;Dispensary;Acute;TRUE;487.55;R424 to R1,530
+P00351;Chronic item 00351;Dispensary;Chronic;TRUE;258.14;R159 to R423
+P00352;Acute item 00352;Dispensary;Acute;TRUE;621.78;R424 to R1,530
+P00353;Compounded item 00353;Dispensary;Compounded;TRUE;805.67;R424 to R1,530
+P00354;Chronic item 00354;Dispensary;Chronic;TRUE;331.03;R159 to R423
+P00355;Chronic item 00355;Dispensary;Chronic;TRUE;1334.33;R424 to R1,530
+P00356;Chronic item 00356;Dispensary;Chronic;TRUE;653.56;R424 to R1,530
+P00357;Chronic item 00357;Dispensary;Chronic;TRUE;87.62;Under R159
+P00358;Schedule 5 item 00358;Dispensary;Schedule 5;TRUE;219.46;R159 to R423
+P00359;Chronic item 00359;Dispensary;Chronic;TRUE;640.88;R424 to R1,530
+P00360;Chronic item 00360;Dispensary;Chronic;TRUE;932.96;R424 to R1,530
+P00361;Compounded item 00361;Dispensary;Compounded;TRUE;862.68;R424 to R1,530
+P00362;Acute item 00362;Dispensary;Acute;TRUE;1188.05;R424 to R1,530
+P00363;Schedule 5 item 00363;Dispensary;Schedule 5;TRUE;953.75;R424 to R1,530
+P00364;Chronic item 00364;Dispensary;Chronic;TRUE;1756.00;R1,531 and above
+P00365;Compounded item 00365;Dispensary;Compounded;TRUE;1247.77;R424 to R1,530
+P00366;Compounded item 00366;Dispensary;Compounded;TRUE;157.27;Under R159
+P00367;Schedule 5 item 00367;Dispensary;Schedule 5;TRUE;1450.45;R424 to R1,530
+P00368;Chronic item 00368;Dispensary;Chronic;TRUE;1110.05;R424 to R1,530
+P00369;Chronic item 00369;Dispensary;Chronic;TRUE;924.26;R424 to R1,530
+P00370;Schedule 5 item 00370;Dispensary;Schedule 5;TRUE;931.38;R424 to R1,530
+P00371;Compounded item 00371;Dispensary;Compounded;TRUE;243.73;R159 to R423
+P00372;Compounded item 00372;Dispensary;Compounded;TRUE;1034.57;R424 to R1,530
+P00373;Chronic item 00373;Dispensary;Chronic;TRUE;988.60;R424 to R1,530
+P00374;Schedule 5 item 00374;Dispensary;Schedule 5;TRUE;1148.15;R424 to R1,530
+P00375;Schedule 5 item 00375;Dispensary;Schedule 5;TRUE;227.04;R159 to R423
+P00376;Schedule 5 item 00376;Dispensary;Schedule 5;TRUE;116.25;Under R159
+P00377;Compounded item 00377;Dispensary;Compounded;TRUE;1203.80;R424 to R1,530
+P00378;Compounded item 00378;Dispensary;Compounded;TRUE;189.25;R159 to R423
+P00379;Compounded item 00379;Dispensary;Compounded;TRUE;151.54;Under R159
+P00380;Schedule 5 item 00380;Dispensary;Schedule 5;TRUE;295.44;R159 to R423
+P00381;Chronic item 00381;Dispensary;Chronic;TRUE;325.22;R159 to R423
+P00382;Chronic item 00382;Dispensary;Chronic;TRUE;169.92;R159 to R423
+P00383;Chronic item 00383;Dispensary;Chronic;TRUE;293.86;R159 to R423
+P00384;Compounded item 00384;Dispensary;Compounded;TRUE;1473.65;R424 to R1,530
+P00385;Chronic item 00385;Dispensary;Chronic;TRUE;275.31;R159 to R423
+P00386;Acute item 00386;Dispensary;Acute;TRUE;142.05;Under R159
+P00387;Chronic item 00387;Dispensary;Chronic;TRUE;1052.44;R424 to R1,530
+P00388;Compounded item 00388;Dispensary;Compounded;TRUE;797.66;R424 to R1,530
+P00389;Chronic item 00389;Dispensary;Chronic;TRUE;389.76;R159 to R423
+P00390;Compounded item 00390;Dispensary;Compounded;TRUE;123.23;Under R159
+P00391;Schedule 5 item 00391;Dispensary;Schedule 5;TRUE;1669.31;R1,531 and above
+P00392;Compounded item 00392;Dispensary;Compounded;TRUE;1150.78;R424 to R1,530
+P00393;Schedule 5 item 00393;Dispensary;Schedule 5;TRUE;1160.60;R424 to R1,530
+P00394;Compounded item 00394;Dispensary;Compounded;TRUE;207.04;R159 to R423
+P00395;Acute item 00395;Dispensary;Acute;TRUE;666.70;R424 to R1,530
+P00396;Chronic item 00396;Dispensary;Chronic;TRUE;364.50;R159 to R423
+P00397;Compounded item 00397;Dispensary;Compounded;TRUE;189.34;R159 to R423
+P00398;Acute item 00398;Dispensary;Acute;TRUE;1537.20;R1,531 and above
+P00399;Acute item 00399;Dispensary;Acute;TRUE;112.53;Under R159
+P00400;Dermacare item 00400;Beauty;Dermacare;FALSE;385.47;
+P00401;Dermacare item 00401;Beauty;Dermacare;FALSE;292.87;
+P00402;Skincare item 00402;Beauty;Skincare;FALSE;593.05;
+P00403;Fragrance item 00403;Beauty;Fragrance;FALSE;919.38;
+P00404;Skincare item 00404;Beauty;Skincare;FALSE;820.92;
+P00405;Cosmetics item 00405;Beauty;Cosmetics;FALSE;821.11;
+P00406;Fragrance item 00406;Beauty;Fragrance;FALSE;566.73;
+P00407;Dermacare item 00407;Beauty;Dermacare;FALSE;883.04;
+P00408;Skincare item 00408;Beauty;Skincare;FALSE;162.75;
+P00409;Fragrance item 00409;Beauty;Fragrance;FALSE;561.36;
+P00410;Fragrance item 00410;Beauty;Fragrance;FALSE;301.70;
+P00411;Skincare item 00411;Beauty;Skincare;FALSE;686.31;
+P00412;Cosmetics item 00412;Beauty;Cosmetics;FALSE;1293.65;
+P00413;Cosmetics item 00413;Beauty;Cosmetics;FALSE;969.37;
+P00414;Fragrance item 00414;Beauty;Fragrance;FALSE;603.53;
+P00415;Cosmetics item 00415;Beauty;Cosmetics;FALSE;1220.09;
+P00416;Dermacare item 00416;Beauty;Dermacare;FALSE;468.26;
+P00417;Cosmetics item 00417;Beauty;Cosmetics;FALSE;220.40;
+P00418;Cosmetics item 00418;Beauty;Cosmetics;FALSE;606.94;
+P00419;Skincare item 00419;Beauty;Skincare;FALSE;461.12;
+P00420;Skincare item 00420;Beauty;Skincare;FALSE;758.97;
+P00421;Fragrance item 00421;Beauty;Fragrance;FALSE;1149.11;
+P00422;Cosmetics item 00422;Beauty;Cosmetics;FALSE;596.73;
+P00423;Cosmetics item 00423;Beauty;Cosmetics;FALSE;448.34;
+P00424;Fragrance item 00424;Beauty;Fragrance;FALSE;912.91;
+P00425;Skincare item 00425;Beauty;Skincare;FALSE;572.75;
+P00426;Skincare item 00426;Beauty;Skincare;FALSE;584.80;
+P00427;Cosmetics item 00427;Beauty;Cosmetics;FALSE;1120.29;
+P00428;Dermacare item 00428;Beauty;Dermacare;FALSE;1223.82;
+P00429;Dermacare item 00429;Beauty;Dermacare;FALSE;635.78;
+P00430;Cosmetics item 00430;Beauty;Cosmetics;FALSE;858.44;
+P00431;Cosmetics item 00431;Beauty;Cosmetics;FALSE;509.04;
+P00432;Skincare item 00432;Beauty;Skincare;FALSE;1078.03;
+P00433;Dermacare item 00433;Beauty;Dermacare;FALSE;584.06;
+P00434;Cosmetics item 00434;Beauty;Cosmetics;FALSE;645.39;
+P00435;Skincare item 00435;Beauty;Skincare;FALSE;598.19;
+P00436;Skincare item 00436;Beauty;Skincare;FALSE;467.88;
+P00437;Skincare item 00437;Beauty;Skincare;FALSE;1001.33;
+P00438;Cosmetics item 00438;Beauty;Cosmetics;FALSE;304.52;
+P00439;Skincare item 00439;Beauty;Skincare;FALSE;1114.10;
+P00440;Skincare item 00440;Beauty;Skincare;FALSE;590.76;
+P00441;Skincare item 00441;Beauty;Skincare;FALSE;402.35;
+P00442;Fragrance item 00442;Beauty;Fragrance;FALSE;386.95;
+P00443;Fragrance item 00443;Beauty;Fragrance;FALSE;257.92;
+P00444;Cosmetics item 00444;Beauty;Cosmetics;FALSE;833.47;
+P00445;Skincare item 00445;Beauty;Skincare;FALSE;680.83;
+P00446;Skincare item 00446;Beauty;Skincare;FALSE;550.21;
+P00447;Fragrance item 00447;Beauty;Fragrance;FALSE;345.51;
+P00448;Dermacare item 00448;Beauty;Dermacare;FALSE;839.20;
+P00449;Dermacare item 00449;Beauty;Dermacare;FALSE;401.21;
+P00450;Fragrance item 00450;Beauty;Fragrance;FALSE;1244.50;
+P00451;Dermacare item 00451;Beauty;Dermacare;FALSE;708.36;
+P00452;Fragrance item 00452;Beauty;Fragrance;FALSE;490.17;
+P00453;Fragrance item 00453;Beauty;Fragrance;FALSE;900.41;
+P00454;Fragrance item 00454;Beauty;Fragrance;FALSE;591.69;
+P00455;Dermacare item 00455;Beauty;Dermacare;FALSE;639.55;
+P00456;Skincare item 00456;Beauty;Skincare;FALSE;363.21;
+P00457;Skincare item 00457;Beauty;Skincare;FALSE;369.04;
+P00458;Skincare item 00458;Beauty;Skincare;FALSE;593.48;
+P00459;Cosmetics item 00459;Beauty;Cosmetics;FALSE;854.59;
+P00460;Cosmetics item 00460;Beauty;Cosmetics;FALSE;554.95;
+P00461;Skincare item 00461;Beauty;Skincare;FALSE;756.05;
+P00462;Skincare item 00462;Beauty;Skincare;FALSE;755.91;
+P00463;Dermacare item 00463;Beauty;Dermacare;FALSE;1160.47;
+P00464;Skincare item 00464;Beauty;Skincare;FALSE;869.84;
+P00465;Cosmetics item 00465;Beauty;Cosmetics;FALSE;824.23;
+P00466;Dermacare item 00466;Beauty;Dermacare;FALSE;808.01;
+P00467;Fragrance item 00467;Beauty;Fragrance;FALSE;493.08;
+P00468;Dermacare item 00468;Beauty;Dermacare;FALSE;1225.34;
+P00469;Cosmetics item 00469;Beauty;Cosmetics;FALSE;994.07;
+P00470;Fragrance item 00470;Beauty;Fragrance;FALSE;885.63;
+P00471;Dermacare item 00471;Beauty;Dermacare;FALSE;1104.39;
+P00472;Cosmetics item 00472;Beauty;Cosmetics;FALSE;666.64;
+P00473;Skincare item 00473;Beauty;Skincare;FALSE;1074.54;
+P00474;Fragrance item 00474;Beauty;Fragrance;FALSE;838.96;
+P00475;Skincare item 00475;Beauty;Skincare;FALSE;1177.87;
+P00476;Cosmetics item 00476;Beauty;Cosmetics;FALSE;667.20;
+P00477;Fragrance item 00477;Beauty;Fragrance;FALSE;549.37;
+P00478;Cosmetics item 00478;Beauty;Cosmetics;FALSE;657.75;
+P00479;Cosmetics item 00479;Beauty;Cosmetics;FALSE;531.17;
+P00480;Fragrance item 00480;Beauty;Fragrance;FALSE;602.88;
+P00481;Dermacare item 00481;Beauty;Dermacare;FALSE;1179.98;
+P00482;Fragrance item 00482;Beauty;Fragrance;FALSE;1000.49;
+P00483;Fragrance item 00483;Beauty;Fragrance;FALSE;791.05;
+P00484;Fragrance item 00484;Beauty;Fragrance;FALSE;978.90;
+P00485;Skincare item 00485;Beauty;Skincare;FALSE;880.01;
+P00486;Dermacare item 00486;Beauty;Dermacare;FALSE;1013.69;
+P00487;Fragrance item 00487;Beauty;Fragrance;FALSE;351.20;
+P00488;Dermacare item 00488;Beauty;Dermacare;FALSE;711.51;
+P00489;Fragrance item 00489;Beauty;Fragrance;FALSE;780.14;
+P00490;Dermacare item 00490;Beauty;Dermacare;FALSE;1105.05;
+P00491;Skincare item 00491;Beauty;Skincare;FALSE;337.53;
+P00492;Fragrance item 00492;Beauty;Fragrance;FALSE;687.79;
+P00493;Skincare item 00493;Beauty;Skincare;FALSE;377.80;
+P00494;Skincare item 00494;Beauty;Skincare;FALSE;236.26;
+P00495;Dermacare item 00495;Beauty;Dermacare;FALSE;698.35;
+P00496;Dermacare item 00496;Beauty;Dermacare;FALSE;804.55;
+P00497;Fragrance item 00497;Beauty;Fragrance;FALSE;477.84;
+P00498;Fragrance item 00498;Beauty;Fragrance;FALSE;373.62;
+P00499;Skincare item 00499;Beauty;Skincare;FALSE;704.35;
+P00500;Skincare item 00500;Beauty;Skincare;FALSE;872.62;
+P00501;Fragrance item 00501;Beauty;Fragrance;FALSE;690.12;
+P00502;Cosmetics item 00502;Beauty;Cosmetics;FALSE;632.12;
+P00503;Dermacare item 00503;Beauty;Dermacare;FALSE;766.42;
+P00504;Fragrance item 00504;Beauty;Fragrance;FALSE;310.64;
+P00505;Cosmetics item 00505;Beauty;Cosmetics;FALSE;1021.54;
+P00506;Skincare item 00506;Beauty;Skincare;FALSE;1061.53;
+P00507;Cosmetics item 00507;Beauty;Cosmetics;FALSE;930.78;
+P00508;Dermacare item 00508;Beauty;Dermacare;FALSE;750.24;
+P00509;Fragrance item 00509;Beauty;Fragrance;FALSE;542.70;
+P00510;Skincare item 00510;Beauty;Skincare;FALSE;1037.34;
+P00511;Cosmetics item 00511;Beauty;Cosmetics;FALSE;219.99;
+P00512;Skincare item 00512;Beauty;Skincare;FALSE;924.99;
+P00513;Cosmetics item 00513;Beauty;Cosmetics;FALSE;741.84;
+P00514;Dermacare item 00514;Beauty;Dermacare;FALSE;785.77;
+P00515;Cosmetics item 00515;Beauty;Cosmetics;FALSE;377.68;
+P00516;Cosmetics item 00516;Beauty;Cosmetics;FALSE;688.95;
+P00517;Dermacare item 00517;Beauty;Dermacare;FALSE;595.24;
+P00518;Fragrance item 00518;Beauty;Fragrance;FALSE;927.62;
+P00519;Skincare item 00519;Beauty;Skincare;FALSE;595.84;
+P00520;Dermacare item 00520;Beauty;Dermacare;FALSE;691.61;
+P00521;Fragrance item 00521;Beauty;Fragrance;FALSE;830.55;
+P00522;Cosmetics item 00522;Beauty;Cosmetics;FALSE;523.13;
+P00523;Dermacare item 00523;Beauty;Dermacare;FALSE;844.28;
+P00524;Dermacare item 00524;Beauty;Dermacare;FALSE;324.97;
+P00525;Cosmetics item 00525;Beauty;Cosmetics;FALSE;887.19;
+P00526;Dermacare item 00526;Beauty;Dermacare;FALSE;529.08;
+P00527;Cosmetics item 00527;Beauty;Cosmetics;FALSE;202.09;
+P00528;Skincare item 00528;Beauty;Skincare;FALSE;545.86;
+P00529;Cosmetics item 00529;Beauty;Cosmetics;FALSE;546.78;
+P00530;Dermacare item 00530;Beauty;Dermacare;FALSE;581.01;
+P00531;Skincare item 00531;Beauty;Skincare;FALSE;915.99;
+P00532;Skincare item 00532;Beauty;Skincare;FALSE;1183.55;
+P00533;Baby toiletries item 00533;Baby;Baby toiletries;FALSE;325.92;
+P00534;Formula item 00534;Baby;Formula;FALSE;466.71;
+P00535;Nappies item 00535;Baby;Nappies;FALSE;461.76;
+P00536;Feeding item 00536;Baby;Feeding;FALSE;283.56;
+P00537;Feeding item 00537;Baby;Feeding;FALSE;443.69;
+P00538;Feeding item 00538;Baby;Feeding;FALSE;184.81;
+P00539;Nappies item 00539;Baby;Nappies;FALSE;350.12;
+P00540;Baby toiletries item 00540;Baby;Baby toiletries;FALSE;758.50;
+P00541;Baby toiletries item 00541;Baby;Baby toiletries;FALSE;475.95;
+P00542;Baby toiletries item 00542;Baby;Baby toiletries;FALSE;262.86;
+P00543;Nappies item 00543;Baby;Nappies;FALSE;546.57;
+P00544;Baby toiletries item 00544;Baby;Baby toiletries;FALSE;698.56;
+P00545;Nappies item 00545;Baby;Nappies;FALSE;162.98;
+P00546;Formula item 00546;Baby;Formula;FALSE;251.52;
+P00547;Baby toiletries item 00547;Baby;Baby toiletries;FALSE;580.53;
+P00548;Baby toiletries item 00548;Baby;Baby toiletries;FALSE;562.97;
+P00549;Feeding item 00549;Baby;Feeding;FALSE;613.78;
+P00550;Formula item 00550;Baby;Formula;FALSE;597.24;
+P00551;Formula item 00551;Baby;Formula;FALSE;708.54;
+P00552;Formula item 00552;Baby;Formula;FALSE;729.57;
+P00553;Baby toiletries item 00553;Baby;Baby toiletries;FALSE;451.66;
+P00554;Baby toiletries item 00554;Baby;Baby toiletries;FALSE;522.50;
+P00555;Nappies item 00555;Baby;Nappies;FALSE;816.59;
+P00556;Feeding item 00556;Baby;Feeding;FALSE;483.29;
+P00557;Formula item 00557;Baby;Formula;FALSE;786.24;
+P00558;Baby toiletries item 00558;Baby;Baby toiletries;FALSE;725.75;
+P00559;Feeding item 00559;Baby;Feeding;FALSE;873.24;
+P00560;Nappies item 00560;Baby;Nappies;FALSE;485.03;
+P00561;Nappies item 00561;Baby;Nappies;FALSE;273.70;
+P00562;Baby toiletries item 00562;Baby;Baby toiletries;FALSE;219.54;
+P00563;Nappies item 00563;Baby;Nappies;FALSE;335.25;
+P00564;Feeding item 00564;Baby;Feeding;FALSE;462.63;
+P00565;Nappies item 00565;Baby;Nappies;FALSE;169.38;
+P00566;Feeding item 00566;Baby;Feeding;FALSE;603.70;
+P00567;Nappies item 00567;Baby;Nappies;FALSE;351.76;
+P00568;Nappies item 00568;Baby;Nappies;FALSE;622.49;
+P00569;Formula item 00569;Baby;Formula;FALSE;540.08;
+P00570;Baby toiletries item 00570;Baby;Baby toiletries;FALSE;356.98;
+P00571;Formula item 00571;Baby;Formula;FALSE;502.16;
+P00572;Baby toiletries item 00572;Baby;Baby toiletries;FALSE;265.01;
+P00573;Feeding item 00573;Baby;Feeding;FALSE;506.85;
+P00574;Baby toiletries item 00574;Baby;Baby toiletries;FALSE;216.55;
+P00575;Formula item 00575;Baby;Formula;FALSE;795.18;
+P00576;Formula item 00576;Baby;Formula;FALSE;337.83;
+P00577;Formula item 00577;Baby;Formula;FALSE;325.26;
+P00578;Baby toiletries item 00578;Baby;Baby toiletries;FALSE;555.99;
+P00579;Nappies item 00579;Baby;Nappies;FALSE;427.63;
+P00580;Formula item 00580;Baby;Formula;FALSE;445.91;
+P00581;Baby toiletries item 00581;Baby;Baby toiletries;FALSE;586.38;
+P00582;Baby toiletries item 00582;Baby;Baby toiletries;FALSE;509.45;
+P00583;Baby toiletries item 00583;Baby;Baby toiletries;FALSE;874.26;
+P00584;Baby toiletries item 00584;Baby;Baby toiletries;FALSE;467.05;
+P00585;Nappies item 00585;Baby;Nappies;FALSE;388.70;
+P00586;Nappies item 00586;Baby;Nappies;FALSE;700.84;
+P00587;Formula item 00587;Baby;Formula;FALSE;330.10;
+P00588;Formula item 00588;Baby;Formula;FALSE;707.82;
+P00589;Nappies item 00589;Baby;Nappies;FALSE;549.38;
+P00590;Feeding item 00590;Baby;Feeding;FALSE;364.82;
+P00591;Formula item 00591;Baby;Formula;FALSE;162.02;
+P00592;Baby toiletries item 00592;Baby;Baby toiletries;FALSE;471.34;
+P00593;Formula item 00593;Baby;Formula;FALSE;572.65;
+P00594;Formula item 00594;Baby;Formula;FALSE;352.33;
+P00595;Feeding item 00595;Baby;Feeding;FALSE;744.08;
+P00596;Formula item 00596;Baby;Formula;FALSE;688.54;
+P00597;Feeding item 00597;Baby;Feeding;FALSE;714.88;
+P00598;Baby toiletries item 00598;Baby;Baby toiletries;FALSE;660.54;
+P00599;Nappies item 00599;Baby;Nappies;FALSE;682.34;
+P00600;Formula item 00600;Baby;Formula;FALSE;350.31;
+P00601;Baby toiletries item 00601;Baby;Baby toiletries;FALSE;254.17;
+P00602;Formula item 00602;Baby;Formula;FALSE;336.45;
+P00603;Feeding item 00603;Baby;Feeding;FALSE;695.75;
+P00604;Feeding item 00604;Baby;Feeding;FALSE;625.72;
+P00605;Feeding item 00605;Baby;Feeding;FALSE;631.39;
+P00606;Feeding item 00606;Baby;Feeding;FALSE;508.72;
+P00607;Feeding item 00607;Baby;Feeding;FALSE;401.27;
+P00608;Baby toiletries item 00608;Baby;Baby toiletries;FALSE;625.16;
+P00609;Feeding item 00609;Baby;Feeding;FALSE;544.89;
+P00610;Feeding item 00610;Baby;Feeding;FALSE;573.10;
+P00611;Baby toiletries item 00611;Baby;Baby toiletries;FALSE;290.48;
+P00612;Formula item 00612;Baby;Formula;FALSE;188.93;
+P00613;Feeding item 00613;Baby;Feeding;FALSE;642.19;
+P00614;Feeding item 00614;Baby;Feeding;FALSE;568.78;
+P00615;Baby toiletries item 00615;Baby;Baby toiletries;FALSE;277.76;
+P00616;Nappies item 00616;Baby;Nappies;FALSE;512.80;
+P00617;Feeding item 00617;Baby;Feeding;FALSE;277.67;
+P00618;Feeding item 00618;Baby;Feeding;FALSE;449.00;
+P00619;Baby toiletries item 00619;Baby;Baby toiletries;FALSE;421.35;
+P00620;Feeding item 00620;Baby;Feeding;FALSE;556.12;
+P00621;Nappies item 00621;Baby;Nappies;FALSE;508.26;
+P00622;Feeding item 00622;Baby;Feeding;FALSE;685.46;
+P00623;Baby toiletries item 00623;Baby;Baby toiletries;FALSE;138.13;
+P00624;Formula item 00624;Baby;Formula;FALSE;397.41;
+P00625;Feeding item 00625;Baby;Feeding;FALSE;791.18;
+P00626;Formula item 00626;Baby;Formula;FALSE;450.98;
+P00627;Baby toiletries item 00627;Baby;Baby toiletries;FALSE;214.59;
+P00628;Baby toiletries item 00628;Baby;Baby toiletries;FALSE;693.98;
+P00629;Formula item 00629;Baby;Formula;FALSE;561.85;
+P00630;Nappies item 00630;Baby;Nappies;FALSE;858.69;
+P00631;Formula item 00631;Baby;Formula;FALSE;163.23;
+P00632;Formula item 00632;Baby;Formula;FALSE;402.30;
+P00633;Nappies item 00633;Baby;Nappies;FALSE;495.00;
+P00634;Formula item 00634;Baby;Formula;FALSE;649.06;
+P00635;Baby toiletries item 00635;Baby;Baby toiletries;FALSE;440.64;
+P00636;Nappies item 00636;Baby;Nappies;FALSE;728.44;
+P00637;Formula item 00637;Baby;Formula;FALSE;379.07;
+P00638;Nappies item 00638;Baby;Nappies;FALSE;437.83;
+P00639;Baby toiletries item 00639;Baby;Baby toiletries;FALSE;566.03;
+P00640;Formula item 00640;Baby;Formula;FALSE;467.99;
+P00641;Formula item 00641;Baby;Formula;FALSE;526.44;
+P00642;Feeding item 00642;Baby;Feeding;FALSE;572.59;
+P00643;Feeding item 00643;Baby;Feeding;FALSE;505.62;
+P00644;Formula item 00644;Baby;Formula;FALSE;319.20;
+P00645;Nappies item 00645;Baby;Nappies;FALSE;355.78;
+P00646;Feeding item 00646;Baby;Feeding;FALSE;351.24;
+P00647;Baby toiletries item 00647;Baby;Baby toiletries;FALSE;801.69;
+P00648;Baby toiletries item 00648;Baby;Baby toiletries;FALSE;405.13;
+P00649;Feeding item 00649;Baby;Feeding;FALSE;442.54;
+P00650;Nappies item 00650;Baby;Nappies;FALSE;836.43;
+P00651;Nappies item 00651;Baby;Nappies;FALSE;322.24;
+P00652;Feeding item 00652;Baby;Feeding;FALSE;795.74;
+P00653;Baby toiletries item 00653;Baby;Baby toiletries;FALSE;239.03;
+P00654;Baby toiletries item 00654;Baby;Baby toiletries;FALSE;415.09;
+P00655;Nappies item 00655;Baby;Nappies;FALSE;509.32;
+P00656;Feeding item 00656;Baby;Feeding;FALSE;347.54;
+P00657;Nappies item 00657;Baby;Nappies;FALSE;319.70;
+P00658;Nappies item 00658;Baby;Nappies;FALSE;314.82;
+P00659;Baby toiletries item 00659;Baby;Baby toiletries;FALSE;459.14;
+P00660;Nappies item 00660;Baby;Nappies;FALSE;557.25;
+P00661;Nappies item 00661;Baby;Nappies;FALSE;300.22;
+P00662;Formula item 00662;Baby;Formula;FALSE;396.78;
+P00663;Formula item 00663;Baby;Formula;FALSE;569.01;
+P00664;Baby toiletries item 00664;Baby;Baby toiletries;FALSE;537.54;
+P00665;Feeding item 00665;Baby;Feeding;FALSE;411.54;
+P00666;Beverages item 00666;Wellness food;Beverages;FALSE;127.91;
+P00667;Snacks item 00667;Wellness food;Snacks;FALSE;156.71;
+P00668;Snacks item 00668;Wellness food;Snacks;FALSE;221.26;
+P00669;Snacks item 00669;Wellness food;Snacks;FALSE;48.27;
+P00670;Snacks item 00670;Wellness food;Snacks;FALSE;221.44;
+P00671;Meal replacement item 00671;Wellness food;Meal replacement;FALSE;120.05;
+P00672;Free from item 00672;Wellness food;Free from;FALSE;93.97;
+P00673;Free from item 00673;Wellness food;Free from;FALSE;185.89;
+P00674;Beverages item 00674;Wellness food;Beverages;FALSE;86.97;
+P00675;Meal replacement item 00675;Wellness food;Meal replacement;FALSE;131.26;
+P00676;Free from item 00676;Wellness food;Free from;FALSE;64.14;
+P00677;Snacks item 00677;Wellness food;Snacks;FALSE;68.27;
+P00678;Beverages item 00678;Wellness food;Beverages;FALSE;177.51;
+P00679;Meal replacement item 00679;Wellness food;Meal replacement;FALSE;102.17;
+P00680;Snacks item 00680;Wellness food;Snacks;FALSE;141.29;
+P00681;Beverages item 00681;Wellness food;Beverages;FALSE;134.00;
+P00682;Meal replacement item 00682;Wellness food;Meal replacement;FALSE;243.44;
+P00683;Free from item 00683;Wellness food;Free from;FALSE;154.70;
+P00684;Beverages item 00684;Wellness food;Beverages;FALSE;64.18;
+P00685;Free from item 00685;Wellness food;Free from;FALSE;120.39;
+P00686;Snacks item 00686;Wellness food;Snacks;FALSE;96.09;
+P00687;Beverages item 00687;Wellness food;Beverages;FALSE;149.04;
+P00688;Meal replacement item 00688;Wellness food;Meal replacement;FALSE;104.32;
+P00689;Meal replacement item 00689;Wellness food;Meal replacement;FALSE;138.89;
+P00690;Snacks item 00690;Wellness food;Snacks;FALSE;176.38;
+P00691;Free from item 00691;Wellness food;Free from;FALSE;99.09;
+P00692;Free from item 00692;Wellness food;Free from;FALSE;211.62;
+P00693;Snacks item 00693;Wellness food;Snacks;FALSE;89.05;
+P00694;Snacks item 00694;Wellness food;Snacks;FALSE;65.85;
+P00695;Free from item 00695;Wellness food;Free from;FALSE;158.25;
+P00696;Free from item 00696;Wellness food;Free from;FALSE;114.53;
+P00697;Beverages item 00697;Wellness food;Beverages;FALSE;149.08;
+P00698;Free from item 00698;Wellness food;Free from;FALSE;124.32;
+P00699;Meal replacement item 00699;Wellness food;Meal replacement;FALSE;114.26;
+P00700;Meal replacement item 00700;Wellness food;Meal replacement;FALSE;67.49;
+P00701;Beverages item 00701;Wellness food;Beverages;FALSE;136.67;
+P00702;Meal replacement item 00702;Wellness food;Meal replacement;FALSE;119.16;
+P00703;Meal replacement item 00703;Wellness food;Meal replacement;FALSE;116.42;
+P00704;Meal replacement item 00704;Wellness food;Meal replacement;FALSE;120.59;
+P00705;Beverages item 00705;Wellness food;Beverages;FALSE;176.71;
+P00706;Beverages item 00706;Wellness food;Beverages;FALSE;199.07;
+P00707;Snacks item 00707;Wellness food;Snacks;FALSE;203.38;
+P00708;Meal replacement item 00708;Wellness food;Meal replacement;FALSE;125.07;
+P00709;Beverages item 00709;Wellness food;Beverages;FALSE;164.27;
+P00710;Free from item 00710;Wellness food;Free from;FALSE;89.38;
+P00711;Meal replacement item 00711;Wellness food;Meal replacement;FALSE;152.84;
+P00712;Free from item 00712;Wellness food;Free from;FALSE;67.26;
+P00713;Free from item 00713;Wellness food;Free from;FALSE;125.28;
+P00714;Free from item 00714;Wellness food;Free from;FALSE;193.50;
+P00715;Meal replacement item 00715;Wellness food;Meal replacement;FALSE;83.95;
+P00716;Free from item 00716;Wellness food;Free from;FALSE;90.39;
+P00717;Meal replacement item 00717;Wellness food;Meal replacement;FALSE;160.96;
+P00718;Free from item 00718;Wellness food;Free from;FALSE;130.46;
+P00719;Free from item 00719;Wellness food;Free from;FALSE;146.71;
+P00720;Meal replacement item 00720;Wellness food;Meal replacement;FALSE;144.16;
+P00721;Beverages item 00721;Wellness food;Beverages;FALSE;109.34;
+P00722;Snacks item 00722;Wellness food;Snacks;FALSE;209.04;
+P00723;Meal replacement item 00723;Wellness food;Meal replacement;FALSE;108.42;
+P00724;Beverages item 00724;Wellness food;Beverages;FALSE;100.55;
+P00725;Beverages item 00725;Wellness food;Beverages;FALSE;94.72;
+P00726;Beverages item 00726;Wellness food;Beverages;FALSE;107.52;
+P00727;Beverages item 00727;Wellness food;Beverages;FALSE;91.97;
+P00728;Beverages item 00728;Wellness food;Beverages;FALSE;152.06;
+P00729;Beverages item 00729;Wellness food;Beverages;FALSE;120.13;
+P00730;Meal replacement item 00730;Wellness food;Meal replacement;FALSE;111.03;
+P00731;Free from item 00731;Wellness food;Free from;FALSE;119.50;
+P00732;Beverages item 00732;Wellness food;Beverages;FALSE;82.09;
+P00733;Beverages item 00733;Wellness food;Beverages;FALSE;194.45;
+P00734;Free from item 00734;Wellness food;Free from;FALSE;220.67;
+P00735;Meal replacement item 00735;Wellness food;Meal replacement;FALSE;50.21;
+P00736;Free from item 00736;Wellness food;Free from;FALSE;228.06;
+P00737;Free from item 00737;Wellness food;Free from;FALSE;125.61;
+P00738;Snacks item 00738;Wellness food;Snacks;FALSE;170.61;
+P00739;Meal replacement item 00739;Wellness food;Meal replacement;FALSE;106.06;
+P00740;Meal replacement item 00740;Wellness food;Meal replacement;FALSE;115.93;
+P00741;Meal replacement item 00741;Wellness food;Meal replacement;FALSE;139.52;
+P00742;Snacks item 00742;Wellness food;Snacks;FALSE;65.50;
+P00743;Beverages item 00743;Wellness food;Beverages;FALSE;96.35;
+P00744;Snacks item 00744;Wellness food;Snacks;FALSE;77.68;
+P00745;Free from item 00745;Wellness food;Free from;FALSE;110.02;
+P00746;Beverages item 00746;Wellness food;Beverages;FALSE;90.72;
+P00747;Snacks item 00747;Wellness food;Snacks;FALSE;88.55;
+P00748;Beverages item 00748;Wellness food;Beverages;FALSE;198.91;
+P00749;Meal replacement item 00749;Wellness food;Meal replacement;FALSE;162.86;
+P00750;Snacks item 00750;Wellness food;Snacks;FALSE;147.66;
+P00751;Beverages item 00751;Wellness food;Beverages;FALSE;97.17;
+P00752;Free from item 00752;Wellness food;Free from;FALSE;119.42;
+P00753;Meal replacement item 00753;Wellness food;Meal replacement;FALSE;108.02;
+P00754;Beverages item 00754;Wellness food;Beverages;FALSE;64.63;
+P00755;Beverages item 00755;Wellness food;Beverages;FALSE;73.71;
+P00756;Free from item 00756;Wellness food;Free from;FALSE;175.32;
+P00757;Free from item 00757;Wellness food;Free from;FALSE;93.95;
+P00758;Snacks item 00758;Wellness food;Snacks;FALSE;169.23;
+P00759;Free from item 00759;Wellness food;Free from;FALSE;192.67;
+P00760;Meal replacement item 00760;Wellness food;Meal replacement;FALSE;158.53;
+P00761;Meal replacement item 00761;Wellness food;Meal replacement;FALSE;83.98;
+P00762;Beverages item 00762;Wellness food;Beverages;FALSE;147.23;
+P00763;Meal replacement item 00763;Wellness food;Meal replacement;FALSE;91.78;
+P00764;Free from item 00764;Wellness food;Free from;FALSE;181.74;
+P00765;Free from item 00765;Wellness food;Free from;FALSE;149.55;
+P00766;Beverages item 00766;Wellness food;Beverages;FALSE;209.18;
+P00767;Beverages item 00767;Wellness food;Beverages;FALSE;176.93;
+P00768;Free from item 00768;Wellness food;Free from;FALSE;109.98;
+P00769;Meal replacement item 00769;Wellness food;Meal replacement;FALSE;163.47;
+P00770;Beverages item 00770;Wellness food;Beverages;FALSE;72.65;
+P00771;Free from item 00771;Wellness food;Free from;FALSE;123.78;
+P00772;Snacks item 00772;Wellness food;Snacks;FALSE;112.04;
+P00773;Snacks item 00773;Wellness food;Snacks;FALSE;78.88;
+P00774;Beverages item 00774;Wellness food;Beverages;FALSE;170.56;
+P00775;Snacks item 00775;Wellness food;Snacks;FALSE;120.97;
+P00776;Snacks item 00776;Wellness food;Snacks;FALSE;238.64;
+P00777;Snacks item 00777;Wellness food;Snacks;FALSE;103.86;
+P00778;Meal replacement item 00778;Wellness food;Meal replacement;FALSE;34.33;
+P00779;Free from item 00779;Wellness food;Free from;FALSE;216.33;
+P00780;Meal replacement item 00780;Wellness food;Meal replacement;FALSE;115.55;
+P00781;Free from item 00781;Wellness food;Free from;FALSE;101.55;
+P00782;Beverages item 00782;Wellness food;Beverages;FALSE;98.16;
+P00783;Meal replacement item 00783;Wellness food;Meal replacement;FALSE;182.01;
+P00784;Meal replacement item 00784;Wellness food;Meal replacement;FALSE;239.28;
+P00785;Free from item 00785;Wellness food;Free from;FALSE;149.73;
+P00786;Snacks item 00786;Wellness food;Snacks;FALSE;228.69;
+P00787;Free from item 00787;Wellness food;Free from;FALSE;110.17;
+P00788;Meal replacement item 00788;Wellness food;Meal replacement;FALSE;143.39;
+P00789;Beverages item 00789;Wellness food;Beverages;FALSE;83.09;
+P00790;Meal replacement item 00790;Wellness food;Meal replacement;FALSE;108.54;
+P00791;Meal replacement item 00791;Wellness food;Meal replacement;FALSE;239.63;
+P00792;Free from item 00792;Wellness food;Free from;FALSE;78.52;
+P00793;Meal replacement item 00793;Wellness food;Meal replacement;FALSE;165.56;
+P00794;Snacks item 00794;Wellness food;Snacks;FALSE;108.65;
+P00795;Meal replacement item 00795;Wellness food;Meal replacement;FALSE;155.98;
+P00796;Free from item 00796;Wellness food;Free from;FALSE;238.14;
+P00797;Free from item 00797;Wellness food;Free from;FALSE;202.12;
+P00798;Free from item 00798;Wellness food;Free from;FALSE;176.73;

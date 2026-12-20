@@ -1,0 +1,109 @@
+month;category;sales_value;source
+Jan-25;Baby;1562899.38;marketing extract
+Jan-25;Beauty;2894992.73;marketing extract
+Jan-25;Dispensary;2855085.96;marketing extract
+Jan-25;Front shop;2280052.30;marketing extract
+Jan-25;Pharmacy OTC;1114726.71;marketing extract
+Jan-25;Wellness food;309131.44;marketing extract
+Feb-25;Baby;1404010.19;marketing extract
+Feb-25;Beauty;2783514.89;marketing extract
+Feb-25;Dispensary;2697354.10;marketing extract
+Feb-25;Front shop;2108988.13;marketing extract
+Feb-25;Pharmacy OTC;1028618.82;marketing extract
+Feb-25;Wellness food;283156.25;marketing extract
+Mar-25;Baby;1653934.91;marketing extract
+Mar-25;Beauty;2780592.00;marketing extract
+Mar-25;Dispensary;2902358.90;marketing extract
+Mar-25;Front shop;2249176.12;marketing extract
+Mar-25;Pharmacy OTC;1094998.83;marketing extract
+Mar-25;Wellness food;338385.60;marketing extract
+Apr-25;Baby;1527836.57;marketing extract
+Apr-25;Beauty;2820983.32;marketing extract
+Apr-25;Dispensary;2769202.90;marketing extract
+Apr-25;Front shop;2144899.01;marketing extract
+Apr-25;Pharmacy OTC;1038484.52;marketing extract
+Apr-25;Wellness food;324069.91;marketing extract
+May-25;Baby;1590656.29;marketing extract
+May-25;Beauty;2872358.83;marketing extract
+May-25;Dispensary;3107321.64;marketing extract
+May-25;Front shop;2255515.91;marketing extract
+May-25;Pharmacy OTC;1094328.22;marketing extract
+May-25;Wellness food;364833.93;marketing extract
+Jun-25;Baby;1503415.84;marketing extract
+Jun-25;Beauty;2791068.75;marketing extract
+Jun-25;Dispensary;2786702.09;marketing extract
+Jun-25;Front shop;2026902.15;marketing extract
+Jun-25;Pharmacy OTC;1030624.28;marketing extract
+Jun-25;Wellness food;346728.07;marketing extract
+Jul-25;Baby;1597307.84;marketing extract
+Jul-25;Beauty;3164063.58;marketing extract
+Jul-25;Dispensary;2932176.81;marketing extract
+Jul-25;Front shop;2192151.66;marketing extract
+Jul-25;Pharmacy OTC;1071400.80;marketing extract
+Jul-25;Wellness food;370044.88;marketing extract
+Aug-25;Baby;1596157.46;marketing extract
+Aug-25;Beauty;2930751.07;marketing extract
+Aug-25;Dispensary;2958215.01;marketing extract
+Aug-25;Front shop;2125572.06;marketing extract
+Aug-25;Pharmacy OTC;1109765.94;marketing extract
+Aug-25;Wellness food;371434.35;marketing extract
+Sept-25;Baby;1487514.54;marketing extract
+Sept-25;Beauty;3046829.30;marketing extract
+Sept-25;Dispensary;3044364.23;marketing extract
+Sept-25;Front shop;2107403.91;marketing extract
+Sept-25;Pharmacy OTC;1056290.56;marketing extract
+Sept-25;Wellness food;341432.67;marketing extract
+Oct-25;Baby;1756348.10;marketing extract
+Oct-25;Beauty;3153616.53;marketing extract
+Oct-25;Dispensary;3063510.94;marketing extract
+Oct-25;Front shop;2175285.37;marketing extract
+Oct-25;Pharmacy OTC;1101872.65;marketing extract
+Oct-25;Wellness food;401812.10;marketing extract
+Nov-25;Baby;1597660.72;marketing extract
+Nov-25;Beauty;3104473.61;marketing extract
+Nov-25;Dispensary;2887601.32;marketing extract
+Nov-25;Front shop;2182113.24;marketing extract
+Nov-25;Pharmacy OTC;1177802.71;marketing extract
+Nov-25;Wellness food;381747.62;marketing extract
+Dec-25;Baby;1689662.03;marketing extract
+Dec-25;Beauty;3273596.63;marketing extract
+Dec-25;Dispensary;3229053.68;marketing extract
+Dec-25;Front shop;2277302.89;marketing extract
+Dec-25;Pharmacy OTC;1111242.48;marketing extract
+Dec-25;Wellness food;382558.69;marketing extract
+Jan-26;Baby;1683740.86;marketing extract
+Jan-26;Beauty;3306966.86;marketing extract
+Jan-26;Dispensary;2976009.87;marketing extract
+Jan-26;Front shop;2160914.57;marketing extract
+Jan-26;Pharmacy OTC;1112645.56;marketing extract
+Jan-26;Wellness food;386355.69;marketing extract
+Feb-26;Baby;1515921.94;marketing extract
+Feb-26;Beauty;2950368.70;marketing extract
+Feb-26;Dispensary;2840144.90;marketing extract
+Feb-26;Front shop;1986293.11;marketing extract
+Feb-26;Pharmacy OTC;1029187.63;marketing extract
+Feb-26;Wellness food;359756.76;marketing extract
+Mar-26;Baby;1926516.85;marketing extract
+Mar-26;Beauty;3671946.54;marketing extract
+Mar-26;Dispensary;3090476.84;marketing extract
+Mar-26;Front shop;2363404.10;marketing extract
+Mar-26;Pharmacy OTC;1239885.61;marketing extract
+Mar-26;Wellness food;410001.49;marketing extract
+Apr-26;Baby;2031432.47;marketing extract
+Apr-26;Beauty;3637714.49;marketing extract
+Apr-26;Dispensary;3089611.39;marketing extract
+Apr-26;Front shop;2330727.09;marketing extract
+Apr-26;Pharmacy OTC;1191392.54;marketing extract
+Apr-26;Wellness food;407838.42;marketing extract
+May-26;Baby;1936861.19;marketing extract
+May-26;Beauty;3906696.69;marketing extract
+May-26;Dispensary;3086615.79;marketing extract
+May-26;Front shop;2382012.44;marketing extract
+May-26;Pharmacy OTC;1311445.71;marketing extract
+May-26;Wellness food;451375.88;marketing extract
+Jun-26;Baby;1132650.44;marketing extract
+Jun-26;Beauty;2242593.84;marketing extract
+Jun-26;Dispensary;2098491.75;marketing extract
+Jun-26;Front shop;1347290.03;marketing extract
+Jun-26;Pharmacy OTC;725113.06;marketing extract
+Jun-26;Wellness food;266897.95;marketing extract
